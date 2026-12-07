@@ -26,19 +26,36 @@ Therefore, D flip-flop always Hold the information, which is available on data i
 
 Next state of D flip-flop is always equal to data input, D for every positive transition of the clock signal. Hence, D flip-flops can be used in registers, shift registers and some of the counters.
 
-**Procedure**
-
-/* write all the steps invloved */
-
 **PROGRAM**
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
-*/
+~~~
+module D_FlipFlop (
+    input  clk,
+    input  D,
+    output reg Q,
+    output Qbar
+);
+
+assign Qbar = ~Q;
+
+always @(posedge clk) begin
+    Q <= D;
+end
+
+endmodule
+~~~
 
 **RTL LOGIC FOR FLIPFLOPS**
+
+<img width="1017" height="538" alt="image" src="https://github.com/user-attachments/assets/f6c34876-24d8-412e-b827-823d302a4456" />
 
 
 **TIMING DIGRAMS FOR FLIP FLOPS**
 
+<img width="1222" height="635" alt="image" src="https://github.com/user-attachments/assets/9a76705d-ead7-41e0-aa09-a6ce43721cd3" />
+
+
 
 **RESULTS**
+
+Thus,The program is executed successfully
